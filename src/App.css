@@ -1,0 +1,31 @@
+body{
+  background: linear-gradient(to right, rgb(108, 108, 255), purple);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 2rem;
+  gap: 10px;
+}
+
+button{
+  background-color: black;
+  color: white;
+  font-weight: bold;
+  padding: 7px 10px;
+  border-radius: 5px;
+}
+
+h1{
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  font-weight: bolder;
+  font-size: 3rem;
+
+}
+
+p{
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  font-weight: bolder;
+  font-size: 2rem;
+
+}
